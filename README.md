@@ -44,7 +44,4 @@ These calculations summarize the provided CSV after applying the course cleaning
 
 The file contains reported layoff events, not a complete census of companies or workers. Missing layoff counts and workforce percentages remain unknown. Repeated rows can describe multiple events for one company. The results are descriptive and do not show that industry or company stage caused layoffs.
 
-## Before publishing
-
-Run the SQL, review the result sets, and add your own short interpretation.
 
